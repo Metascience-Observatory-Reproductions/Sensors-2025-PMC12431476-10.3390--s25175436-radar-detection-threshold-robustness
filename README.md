@@ -82,6 +82,18 @@ Run `python replay.py`; it ends with:
 <tr><td>21</td><td>1.55511</td><td>1.55511</td><td>1.55903</td><td>1.55903</td><td>1.55720</td><td>1.55720</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot that the generator reproduces. Black `+`: the generated value, at the dot's own x position. Grey ring: an extracted marker that is not reproduced (all of panel (a); `python make_overlays.py`).
+
+![Figure 10: 63 of 109 points reproduced](overlays/figure_10_overlay.png)
+
+Figure 10 of Huang et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 10b, 100,000 samples: 21 of 21 points reproduced](overlays/figure_10_zoom_100000_samples.png)
+
+Figure 10b of Huang et al. 2025 (CC BY 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Free fit.** Fitting `lo` and `hi` freely to each series' 21 draws leaves residuals of at most 0.0026 pt; the fitted bounds are 1.540000 and 1.575000, 1.549215 and 1.564785, 1.556222 and 1.557778.
@@ -161,6 +173,7 @@ cover the rest of the reproduction.
 | `checks.py` | supporting observations |
 | `compare.csv` | written by `replay.py`: published, generated, diff for every dot |
 | `extract_points.py` | reads the PDF (needs PyMuPDF and the PDF in `sources/`) |
+| `make_overlays.py`, `overlays/` | draws the reproduced dots and generated values on Fig. 10 (needs PyMuPDF, matplotlib and the PDF in `sources/`; run `replay.py` first) |
 | `screen/` | the Fig. 10a and 10b value tables as screened, and the `rngdetect` outputs |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
 
@@ -170,6 +183,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 octave --no-gui --quiet replay.m
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```

@@ -1,3 +1,3 @@
 numpy
-# optional, only for extract_points.py (it reads the article PDF in sources/):
-# pymupdf
+pymupdf
+matplotlib
