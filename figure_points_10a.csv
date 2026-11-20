@@ -1,0 +1,47 @@
+series,x_pt,y_pt,value
+Fused feature detection,98.7805,352.9692,0.001189957
+Fused feature detection,107.5466,357.0432,0.001119991
+Fused feature detection,116.3133,360.5359,0.001060005
+Fused feature detection,125.0794,347.1460,0.001289967
+Fused feature detection,133.8449,352.9692,0.001189957
+Fused feature detection,142.6139,350.0576,0.001239962
+Fused feature detection,151.3771,367.5215,0.000940033
+Fused feature detection,160.1461,354.1315,0.001169996
+Fused feature detection,168.9093,397.2189,0.000430002
+Fused feature detection,177.6783,379.7491,0.000730032
+Fused feature detection,186.4414,348.3083,0.001270006
+Fused feature detection,195.2105,340.1545,0.001410040
+Fused feature detection,203.9796,390.8145,0.000539992
+Fused feature detection,212.7427,400.7113,0.000370021
+Fused feature detection,221.5117,378.0057,0.000759974
+Fused feature detection,230.2748,364.0287,0.001000019
+Fused feature detection,239.0439,358.7866,0.001090048
+Fused feature detection,247.8070,382.6608,0.000680027
+Fused feature detection,256.5761,389.0652,0.000570036
+Fused feature detection,265.3392,386.1535,0.000620041
+Fused feature detection,274.1083,386.1535,0.000620041
+Fused feature detection,282.8714,387.9029,0.000589997
+Fused feature detection,291.6405,373.3448,0.000840022
+Convexhull detection,98.7805,321.1726,0.001736041
+Convexhull detection,107.5466,343.2974,0.001356064
+Convexhull detection,116.3133,366.5845,0.000956125
+Convexhull detection,125.0794,342.1292,0.001376127
+Convexhull detection,133.8449,359.5990,0.001076096
+Convexhull detection,142.6139,363.0918,0.001016110
+Convexhull detection,151.3771,382.8920,0.000676055
+Convexhull detection,160.1461,347.9525,0.001276116
+Convexhull detection,168.9093,441.1145,-0.000323874
+Convexhull detection,177.6783,398.0254,0.000416151
+Convexhull detection,186.4414,315.3494,0.001836051
+Convexhull detection,195.2105,288.5636,0.002296077
+Convexhull detection,203.9795,335.1437,0.001496098
+Convexhull detection,212.7427,427.1405,-0.000083880
+Convexhull detection,221.5117,377.0688,0.000776065
+Convexhull detection,230.2748,340.9670,0.001396088
+Convexhull detection,239.0439,343.2975,0.001356063
+Convexhull detection,247.8071,403.8504,0.000316110
+Convexhull detection,256.5761,429.4692,-0.000123874
+Convexhull detection,265.3392,420.1532,0.000036122
+Convexhull detection,274.1083,409.6731,0.000216109
+Convexhull detection,282.8714,395.7008,0.000456073
+Convexhull detection,291.6405,358.4368,0.001096057
